@@ -20,5 +20,5 @@ I enjoy hands-on development, rapid prototyping, and building practical tools th
 ### Connect
 
 - [Personal website](https://martingarbade.weebly.com/)  
-- [LinkedIn](https://www.linkedin.com/in/martin-garbade/)  
+- [LinkedIn](https://www.linkedin.com/in/dr-martin-garbade-29460574/)  
 - [relios.vision](https://relios.vision/)
